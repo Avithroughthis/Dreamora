@@ -1,0 +1,469 @@
+{
+  "Goa": {
+    "reviews": [
+      {"user": "Aarav", "rating": 5, "comment": "Beaches are amazing and nightlife is fun!"},
+      {"user": "Sneha", "rating": 4, "comment": "Crowded in peak season, but food is fantastic."},
+      {"user": "Rohan", "rating": 5, "comment": "Perfect for a weekend getaway with friends."}
+    ],
+    "aiSummary": {
+      "pros": ["Beautiful beaches", "Vibrant nightlife", "Delicious seafood"],
+      "cons": ["Crowded during peak season", "Can be expensive"]
+    }
+  },
+  "Jaipur": {
+    "reviews": [
+      {"user": "Priya", "rating": 5, "comment": "Palaces and forts are stunning!"},
+      {"user": "Vikram", "rating": 4, "comment": "Hot in summer, but architecture is mesmerizing."},
+      {"user": "Ananya", "rating": 4, "comment": "Great heritage city for photography lovers."}
+    ],
+    "aiSummary": {
+      "pros": ["Rich heritage", "Beautiful forts and palaces", "Vibrant culture"],
+      "cons": ["Can be hot in summer", "Crowded tourist spots"]
+    }
+  },
+  "Manali": {
+    "reviews": [
+      {"user": "Aditya", "rating": 5, "comment": "Snowfall is magical! Loved Rohtang Pass."},
+      {"user": "Isha", "rating": 4, "comment": "Great for adventure sports, roads can be tricky."},
+      {"user": "Ritika", "rating": 5, "comment": "Peaceful valley with stunning views."}
+    ],
+    "aiSummary": {
+      "pros": ["Scenic valleys", "Adventure activities", "Pleasant weather"],
+      "cons": ["Roads can be difficult", "Crowded in peak season"]
+    }
+  },
+  "Kerala Backwaters": {
+    "reviews": [
+      {"user": "Kavya", "rating": 5, "comment": "Houseboat experience was serene and beautiful."},
+      {"user": "Arjun", "rating": 4, "comment": "Very peaceful, ideal for couples."},
+      {"user": "Neha", "rating": 5, "comment": "Amazing greenery and calm water routes."}
+    ],
+    "aiSummary": {
+      "pros": ["Peaceful houseboat rides", "Lush greenery", "Calm waters"],
+      "cons": ["Limited nightlife", "Can be humid"]
+    }
+  },
+  "Agra (Taj Mahal)": {
+    "reviews": [
+      {"user": "Siddharth", "rating": 5, "comment": "Taj Mahal is a must-visit, truly majestic."},
+      {"user": "Anjali", "rating": 4, "comment": "Beautiful, but very crowded during mornings."},
+      {"user": "Ritika", "rating": 5, "comment": "Amazing history and architecture."}
+    ],
+    "aiSummary": {
+      "pros": ["Iconic architecture", "Rich history", "Photogenic"],
+      "cons": ["Crowded tourist spot", "Limited food options near monument"]
+    }
+  },
+  "Mumbai": {
+    "reviews": [
+      {"user": "Vivek", "rating": 5, "comment": "City never sleeps, loved Marine Drive and food."},
+      {"user": "Neetu", "rating": 4, "comment": "Traffic is hectic, but nightlife is vibrant."},
+      {"user": "Tanya", "rating": 5, "comment": "Great street food and cultural vibe."}
+    ],
+    "aiSummary": {
+      "pros": ["Vibrant nightlife", "Street food paradise", "Cultural hub"],
+      "cons": ["Traffic can be stressful", "Expensive in some areas"]
+    }
+  },
+  "Delhi": {
+    "reviews": [
+      {"user": "Ayesha", "rating": 5, "comment": "Loved exploring monuments and markets."},
+      {"user": "Raghav", "rating": 4, "comment": "Traffic is bad but food and history make up for it."},
+      {"user": "Kabir", "rating": 5, "comment": "Rich history and delicious street food."}
+    ],
+    "aiSummary": {
+      "pros": ["Historical monuments", "Street food and markets", "Vibrant culture"],
+      "cons": ["Traffic congestion", "Air pollution in peak season"]
+    }
+  },
+  "Ladakh": {
+    "reviews": [
+      {"user": "Manish", "rating": 5, "comment": "Stunning landscapes, perfect for bike trips."},
+      {"user": "Deepika", "rating": 4, "comment": "Cold but breathtaking scenery."}
+    ],
+    "aiSummary": {
+      "pros": ["Breathtaking mountains", "Adventure activities", "Serene lakes"],
+      "cons": ["Very cold in winter", "Limited accommodation in remote areas"]
+    }
+  },
+  "Shimla": {
+    "reviews": [
+      {"user": "Rohit", "rating": 5, "comment": "Pleasant hill station with lovely walks."},
+      {"user": "Meera", "rating": 4, "comment": "Beautiful views, but crowded during summers."}
+    ],
+    "aiSummary": {
+      "pros": ["Cool climate", "Scenic walks", "Historic charm"],
+      "cons": ["Crowded in summer", "Expensive hotels"]
+    }
+  },
+  "Darjeeling": {
+    "reviews": [
+      {"user": "Kiran", "rating": 5, "comment": "Tea gardens and toy train are amazing!"},
+      {"user": "Anusha", "rating": 4, "comment": "Lovely views, but roads can be narrow."}
+    ],
+    "aiSummary": {
+      "pros": ["Tea gardens", "Mountain views", "Pleasant weather"],
+      "cons": ["Narrow roads", "Can be rainy"]
+    }
+  },
+  "Ooty": {
+    "reviews": [
+      {"user": "Sanjay", "rating": 5, "comment": "Beautiful botanical gardens and hills."},
+      {"user": "Priyanka", "rating": 4, "comment": "Lovely scenery, can be crowded."}
+    ],
+    "aiSummary": {
+      "pros": ["Scenic hills", "Botanical gardens", "Pleasant climate"],
+      "cons": ["Crowded in holidays", "Touristy"]
+    }
+  },
+  "Auli": {
+    "reviews": [
+      {"user": "Harsh", "rating": 5, "comment": "Perfect skiing slopes and snow activities."},
+      {"user": "Neha", "rating": 4, "comment": "Cold but beautiful scenery."}
+    ],
+    "aiSummary": {
+      "pros": ["Skiing activities", "Snowy landscape", "Peaceful environment"],
+      "cons": ["Very cold in winter", "Limited nightlife"]
+    }
+  },
+  "Gulmarg": {
+    "reviews": [
+      {"user": "Shivam", "rating": 5, "comment": "Excellent snowboarding and skiing."},
+      {"user": "Ankita", "rating": 4, "comment": "Beautiful hills but roads are tricky."}
+    ],
+    "aiSummary": {
+      "pros": ["Snow sports", "Scenic hills", "Peaceful environment"],
+      "cons": ["Roads can be tricky", "Crowded in peak season"]
+    }
+  },
+  "Rann of Kutch": {
+    "reviews": [
+      {"user": "Parth", "rating": 5, "comment": "White desert is mesmerizing, love Rann Utsav."},
+      {"user": "Sanya", "rating": 4, "comment": "Great cultural experience but hot during day."}
+    ],
+    "aiSummary": {
+      "pros": ["Unique white desert", "Cultural festivals", "Photogenic landscape"],
+      "cons": ["Hot during daytime", "Remote location"]
+    }
+  },
+  "Varanasi (Dev Deepawali)": {
+    "reviews": [
+      {"user": "Siddharth", "rating": 5, "comment": "Festival lights are mesmerizing!"},
+      {"user": "Anjali", "rating": 4, "comment": "Crowds are huge, but experience is worth it."}
+    ],
+    "aiSummary": {
+      "pros": ["Spiritual experience", "Beautiful festival lights", "Cultural heritage"],
+      "cons": ["Crowded during festivals", "Limited parking"]
+    }
+  },
+  "Kolkata (Durga Puja)": {
+    "reviews": [
+      {"user": "Rohini", "rating": 5, "comment": "Durga Puja pandals are spectacular!"},
+      {"user": "Arjun", "rating": 4, "comment": "Beautiful decorations, streets can be busy."}
+    ],
+    "aiSummary": {
+      "pros": ["Vibrant festivals", "Beautiful pandals", "Cultural immersion"],
+      "cons": ["Crowded streets", "Traffic issues"]
+    }
+  },
+  "Mathura–Vrindavan (Holi)": {
+    "reviews": [
+      {"user": "Neha", "rating": 5, "comment": "Colors everywhere, amazing celebration."},
+      {"user": "Vikram", "rating": 4, "comment": "Fun but can get messy with water and colors."}
+    ],
+    "aiSummary": {
+      "pros": ["Vibrant festival", "Cultural experience", "Exciting atmosphere"],
+      "cons": ["Messy during celebrations", "Very crowded"]
+    }
+  },
+  "Amritsar (Baisakhi)": {
+    "reviews": [
+      {"user": "Simran", "rating": 5, "comment": "Golden Temple celebrations are divine."},
+      {"user": "Rohan", "rating": 4, "comment": "Crowds can be overwhelming, but worth it."}
+    ],
+    "aiSummary": {
+      "pros": ["Spiritual celebrations", "Cultural richness", "Festive atmosphere"],
+      "cons": ["Crowded during festival", "Limited accommodations nearby"]
+    }
+  },
+  "Pushkar (Camel Fair)": {
+    "reviews": [
+      {"user": "Kiran", "rating": 5, "comment": "Camel fair is colorful and lively."},
+      {"user": "Aditi", "rating": 4, "comment": "Great experience but very touristy."}
+    ],
+    "aiSummary": {
+      "pros": ["Colorful fair", "Cultural events", "Unique experience"],
+      "cons": ["Touristy", "Crowded stalls"]
+    }
+  },
+  "Rishikesh (rafting)": {
+    "reviews": [
+      {"user": "Aarav", "rating": 5, "comment": "Rafting was thrilling! Great adventure experience."},
+      {"user": "Sneha", "rating": 4, "comment": "Loved the Ganges, guides were friendly."}
+    ],
+    "aiSummary": {
+      "pros": ["Adventure sports", "Beautiful riverside views", "Friendly guides"],
+      "cons": ["Can be crowded in peak season", "Limited night activities"]
+    }
+  },
+  "Bir Billing (paragliding)": {
+    "reviews": [
+      {"user": "Vikram", "rating": 5, "comment": "Paragliding over hills is an unforgettable experience."},
+      {"user": "Ananya", "rating": 4, "comment": "Instructors were professional, a bit windy."}
+    ],
+    "aiSummary": {
+      "pros": ["Thrilling paragliding", "Scenic valleys", "Professional instructors"],
+      "cons": ["Weather dependent", "Limited nearby accommodations"]
+    }
+  },
+  "Ladakh (bike trips)": {
+    "reviews": [
+      {"user": "Aditya", "rating": 5, "comment": "Biking through mountains is incredible."},
+      {"user": "Isha", "rating": 4, "comment": "Cold but the scenery is breathtaking."}
+    ],
+    "aiSummary": {
+      "pros": ["Stunning landscapes", "Adventure biking", "Unique cultural experiences"],
+      "cons": ["Harsh weather", "Remote areas with limited amenities"]
+    }
+  },
+  "Andaman (scuba diving)": {
+    "reviews": [
+      {"user": "Kavya", "rating": 5, "comment": "Scuba diving was amazing, underwater life is vibrant."},
+      {"user": "Arjun", "rating": 4, "comment": "Beautiful beaches, pricey activities."}
+    ],
+    "aiSummary": {
+      "pros": ["Marine life", "Scenic beaches", "Adventure activities"],
+      "cons": ["Costly activities", "Remote location"]
+    }
+  },
+  "Spiti Valley (trekking & road trips)": {
+    "reviews": [
+      {"user": "Neha", "rating": 5, "comment": "Trekking was challenging but extremely rewarding."},
+      {"user": "Rohan", "rating": 4, "comment": "Roads are rough but views are unforgettable."}
+    ],
+    "aiSummary": {
+      "pros": ["Adventure trekking", "Breathtaking valleys", "Peaceful surroundings"],
+      "cons": ["Difficult roads", "Limited facilities"]
+    }
+  },
+  "Sikkim": {
+    "reviews": [
+      {"user": "Meera", "rating": 5, "comment": "Peaceful hills and monasteries are stunning."},
+      {"user": "Rohit", "rating": 4, "comment": "Weather is cool, great for nature lovers."}
+    ],
+    "aiSummary": {
+      "pros": ["Beautiful monasteries", "Cool climate", "Scenic landscapes"],
+      "cons": ["Limited nightlife", "Remote areas require planning"]
+    }
+  },
+  "Munnar": {
+    "reviews": [
+      {"user": "Sanjay", "rating": 5, "comment": "Tea plantations are beautiful, peaceful place."},
+      {"user": "Priyanka", "rating": 4, "comment": "Very scenic, but sometimes foggy."}
+    ],
+    "aiSummary": {
+      "pros": ["Tea plantations", "Peaceful environment", "Scenic views"],
+      "cons": ["Foggy weather", "Limited adventure options"]
+    }
+  },
+  "Mussoorie": {
+    "reviews": [
+      {"user": "Harsh", "rating": 5, "comment": "Great hill station for families and nature lovers."},
+      {"user": "Neha", "rating": 4, "comment": "Beautiful sunset views, roads can be narrow."}
+    ],
+    "aiSummary": {
+      "pros": ["Scenic hills", "Pleasant climate", "Family-friendly"],
+      "cons": ["Narrow roads", "Crowded during holidays"]
+    }
+  },
+  "Tawang": {
+    "reviews": [
+      {"user": "Shivam", "rating": 5, "comment": "Monasteries are peaceful and breathtaking."},
+      {"user": "Ankita", "rating": 4, "comment": "Remote but very serene."}
+    ],
+    "aiSummary": {
+      "pros": ["Cultural heritage", "Scenic mountains", "Peaceful atmosphere"],
+      "cons": ["Remote location", "Cold weather"]
+    }
+  },
+  "Coorg": {
+    "reviews": [
+      {"user": "Parth", "rating": 5, "comment": "Coffee plantations and hills are amazing."},
+      {"user": "Sanya", "rating": 4, "comment": "Peaceful, but roads can be hilly."}
+    ],
+    "aiSummary": {
+      "pros": ["Coffee plantations", "Green hills", "Relaxing atmosphere"],
+      "cons": ["Hilly roads", "Limited nightlife"]
+    }
+  },
+  "Andaman & Nicobar": {
+    "reviews": [
+      {"user": "Rohini", "rating": 5, "comment": "Beaches and underwater life are superb."},
+      {"user": "Arjun", "rating": 4, "comment": "Beautiful but expensive stay options."}
+    ],
+    "aiSummary": {
+      "pros": ["Pristine beaches", "Scuba diving", "Scenic islands"],
+      "cons": ["Expensive accommodations", "Remote travel"]
+    }
+  },
+  "Gokarna": {
+    "reviews": [
+      {"user": "Neha", "rating": 5, "comment": "Less crowded beaches, very peaceful."},
+      {"user": "Vikram", "rating": 4, "comment": "Ideal for solo travelers, limited facilities."}
+    ],
+    "aiSummary": {
+      "pros": ["Peaceful beaches", "Less touristy", "Great for relaxation"],
+      "cons": ["Limited facilities", "Remote location"]
+    }
+  },
+  "Pondicherry": {
+    "reviews": [
+      {"user": "Simran", "rating": 5, "comment": "French architecture and beaches are lovely."},
+      {"user": "Rohan", "rating": 4, "comment": "Food is amazing, can be touristy."}
+    ],
+    "aiSummary": {
+      "pros": ["French architecture", "Beaches", "Good food"],
+      "cons": ["Crowded in holidays", "Limited adventure activities"]
+    }
+  },
+  "Lakshadweep": {
+    "reviews": [
+      {"user": "Kiran", "rating": 5, "comment": "Island paradise with crystal clear waters."},
+      {"user": "Aditi", "rating": 4, "comment": "Limited connectivity, but perfect getaway."}
+    ],
+    "aiSummary": {
+      "pros": ["Pristine beaches", "Clear waters", "Secluded and peaceful"],
+      "cons": ["Limited connectivity", "High travel costs"]
+    }
+  },
+  "Hampi": {
+    "reviews": [
+      {"user": "Ananya", "rating": 5, "comment": "Ruins are spectacular, feels like stepping back in time."},
+      {"user": "Vikram", "rating": 4, "comment": "Great for history lovers, few eateries around."}
+    ],
+    "aiSummary": {
+      "pros": ["Historical ruins", "Scenic landscapes", "Peaceful environment"],
+      "cons": ["Limited food options", "Can be remote to reach"]
+    }
+  },
+  "Khajuraho": {
+    "reviews": [
+      {"user": "Ritu", "rating": 5, "comment": "Temples are stunning, amazing carvings."},
+      {"user": "Amit", "rating": 4, "comment": "Cultural experience is great, guide info is useful."}
+    ],
+    "aiSummary": {
+      "pros": ["Intricate temple architecture", "Rich heritage", "Peaceful ambiance"],
+      "cons": ["Limited accommodation", "Remote location"]
+    }
+  },
+  "Varanasi": {
+    "reviews": [
+      {"user": "Meera", "rating": 5, "comment": "Spiritual vibes on the ghats are magical."},
+      {"user": "Arjun", "rating": 4, "comment": "Crowded but very authentic experience."}
+    ],
+    "aiSummary": {
+      "pros": ["Spiritual atmosphere", "Ghats and river experiences", "Rich culture"],
+      "cons": ["Crowded", "Noise and pollution in some areas"]
+    }
+  },
+  "Mysuru": {
+    "reviews": [
+      {"user": "Kavya", "rating": 5, "comment": "Palaces are beautiful, gardens are well maintained."},
+      {"user": "Rohit", "rating": 4, "comment": "Nice heritage city, good for families."}
+    ],
+    "aiSummary": {
+      "pros": ["Palaces and gardens", "Cultural richness", "Family-friendly"],
+      "cons": ["Can be crowded during festivals", "Limited nightlife"]
+    }
+  },
+  "Bangalore": {
+    "reviews": [
+      {"user": "Ritu", "rating": 5, "comment": "Great food and modern city vibe."},
+      {"user": "Amit", "rating": 4, "comment": "Pleasant weather, good cafes, traffic is heavy."}
+    ],
+    "aiSummary": {
+      "pros": ["Modern city", "Pleasant weather", "Good food and cafes"],
+      "cons": ["Traffic congestion", "Urban pollution"]
+    }
+  },
+  "Hyderabad": {
+    "reviews": [
+      {"user": "Neha", "rating": 5, "comment": "Biryani is amazing! Heritage sites are beautiful."},
+      {"user": "Aditya", "rating": 4, "comment": "City is large, but well connected."}
+    ],
+    "aiSummary": {
+      "pros": ["Delicious cuisine", "Heritage monuments", "Well connected city"],
+      "cons": ["Large city, traffic can be an issue", "Hot climate in summer"]
+    }
+  },
+  "Kolkata": {
+    "reviews": [
+      {"user": "Meera", "rating": 5, "comment": "Durga Puja celebrations are unforgettable."},
+      {"user": "Rohan", "rating": 4, "comment": "Cultural vibe is great, streets can be crowded."}
+    ],
+    "aiSummary": {
+      "pros": ["Rich culture", "Festivals and heritage", "Food and street markets"],
+      "cons": ["Crowded streets", "Traffic during festivals"]
+    }
+  },
+  "Ziro Valley": {
+    "reviews": [
+      {"user": "Ankita", "rating": 5, "comment": "Quiet and scenic, perfect for a peaceful getaway."},
+      {"user": "Sanjay", "rating": 4, "comment": "Remote area, very tranquil and refreshing."}
+    ],
+    "aiSummary": {
+      "pros": ["Scenic landscapes", "Tranquil environment", "Unique tribal culture"],
+      "cons": ["Remote location", "Limited amenities"]
+    }
+  },
+  "Majuli": {
+    "reviews": [
+      {"user": "Ritu", "rating": 5, "comment": "Beautiful river island, serene and calm."},
+      {"user": "Vikram", "rating": 4, "comment": "Limited food options but very peaceful."}
+    ],
+    "aiSummary": {
+      "pros": ["Serene river island", "Rich tribal culture", "Peaceful surroundings"],
+      "cons": ["Limited amenities", "Remote location"]
+    }
+  },
+  "Chikmagalur": {
+    "reviews": [
+      {"user": "Aarav", "rating": 5, "comment": "Coffee plantations and hills are breathtaking."},
+      {"user": "Sneha", "rating": 4, "comment": "Excellent for nature lovers, slightly remote."}
+    ],
+    "aiSummary": {
+      "pros": ["Coffee plantations", "Scenic hills", "Nature trails"],
+      "cons": ["Remote location", "Limited nightlife"]
+    }
+  },
+  "Tirthan Valley": {
+    "reviews": [
+      {"user": "Kavya", "rating": 5, "comment": "Perfect place for trekking and nature."},
+      {"user": "Aditya", "rating": 4, "comment": "Peaceful, but limited cafes or shops."}
+    ],
+    "aiSummary": {
+      "pros": ["Trekking paradise", "Quiet and scenic", "Fresh mountain air"],
+      "cons": ["Limited facilities", "Remote access"]
+    }
+  },
+  "Diu": {
+    "reviews": [
+      {"user": "Meera", "rating": 5, "comment": "Beautiful coastal vibes and peaceful beaches."},
+      {"user": "Rohan", "rating": 4, "comment": "Small town, very relaxing."}
+    ],
+    "aiSummary": {
+      "pros": ["Quiet beaches", "Coastal charm", "Relaxing environment"],
+      "cons": ["Limited entertainment", "Small town amenities"]
+    }
+  },
+  "Patnitop": {
+    "reviews": [
+      {"user": "Neha", "rating": 5, "comment": "Hilly spot with amazing views, peaceful stay."},
+      {"user": "Vikram", "rating": 4, "comment": "Perfect for weekend getaways, limited eateries."}
+    ],
+    "aiSummary": {
+      "pros": ["Scenic hills", "Peaceful environment", "Good for short trips"],
+      "cons": ["Limited facilities", "Small town charm"]
+    }
+  }
+}

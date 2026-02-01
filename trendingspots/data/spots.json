@@ -1,0 +1,120 @@
+{
+  "allTimeTrending": [
+    {"name": "Goa", "images": ["../spots/goa1.jpg","../spots/goa2.jpg","../spots/goa3.jpg","../spots/goa4.jpg","../spots/goa5.jpg"], "description": "Beautiful beaches and nightlife.", "rating": 4.7, "events": ["Sunburn Festival"]},
+    {"name": "Jaipur", "images": ["../spots/jaipur1.jpg","../spots/jaipur2.jpg","../spots/jaipur3.jpg","../spots/jaipur4.jpg","../spots/jaipur5.jpg"], "description": "The Pink City with royal palaces.", "rating": 4.6, "events": ["Jaipur Literature Festival"]},
+    {"name": "Manali", "images": ["../spots/manali1.jpg","../spots/manali2.jpg","../spots/manali3.jpg","../spots/manali4.jpg","../spots/manali5.jpg"], "description": "Himalayan beauty and adventure sports.", "rating": 4.8, "events": ["Winter Carnival"]},
+    {"name": "Kerala Backwaters", "images": ["../spots/kerala1.jpg","../spots/kerala2.jpg","../spots/kerala3.jpg","../spots/kerala4.jpg","../spots/kerala5.jpg"], "description": "Scenic houseboats and rivers.", "rating": 4.9, "events": ["Boat Race Festival"]},
+    {"name": "Agra (Taj Mahal)", "images": ["../spots/agra1.jpg","../spots/agra2.jpg","../spots/agra3.jpg","../spots/agra4.jpg","../spots/agra5.jpg"], "description": "World heritage monument.", "rating": 4.9, "events": []},
+    {"name": "Mumbai", "images": ["../spots/mumbai1.jpg","../spots/mumbai2.jpg","../spots/mumbai3.jpg","../spots/mumbai4.jpg","../spots/mumbai5.jpg"], "description": "The city that never sleeps.", "rating": 4.5, "events": ["Mumbai Film Festival"]},
+    {"name": "Delhi", "images": ["../spots/delhi1.jpg","../spots/delhi2.jpg","../spots/delhi3.jpg","../spots/delhi4.jpg","../spots/delhi5.jpg"], "description": "Capital city rich in culture and food.", "rating": 4.6, "events": ["Delhi International Arts Festival"]}
+  ],
+
+  "seasonal": [
+    {"name": "Ladakh", "images": ["../spots/ladakh1.jpg"], "description": "Stunning mountain landscapes.", "rating": 4.9, "events": ["Hemis Festival"], "months": [5,6,7,8]},
+    {"name": "Shimla", "images": ["../spots/shimla1.jpg"], "description": "Hill station perfect for summer.", "rating": 4.7, "events": [], "months": [4,5,6,7]},
+    {"name": "Darjeeling", "images": ["../spots/darjeeling1.jpg"], "description": "Tea gardens and Himalayan views.", "rating": 4.6, "events": [], "months": [4,5,6,7]},
+    {"name": "Ooty", "images": ["../spots/ooty1.jpg"], "description": "Nilgiri hills with pleasant weather.", "rating": 4.6, "events": [], "months": [4,5,6,7]},
+    {"name": "Auli", "images": ["../spots/auli1.jpg","../spots/auli2.jpg","../spots/auli3.jpg","../spots/auli4.jpg","../spots/auli5.jpg"], "description": "Winter skiing destination.", "rating": 4.8, "events": ["Auli skiing festival"], "months": [11,0,1]},
+    {"name": "Gulmarg", "images": ["../spots/gulmarg1.jpg","../spots/gulmarg2.jpg","../spots/gulmarg3.jpg","../spots/gulmarg4.jpg","../spots/gulmarg5.jpg"], "description": "Snow-capped hills and skiing.", "rating": 4.8, "events": [], "months": [11,0,1]},
+    {"name": "Manali", "images": ["../spots/manali_snow1.jpg","../spots/manali_snow2.jpg","../spots/manali_snow3.jpg","../spots/manali_snow4.jpg","../spots/manali_snow5.jpg"], "description": "Snowy winter adventures.", "rating": 4.8, "events": [], "months": [11,0,1]},
+    {"name": "Rann of Kutch", "images": ["../spots/rann1.jpg","../spots/rann2.jpg","../spots/rann3.jpg","../spots/rann4.jpg","../spots/rann5.jpg"], "description": "Salt desert, beautiful in winter.", "rating": 4.7, "events": ["Rann Utsav"], "months": [11,0,1]},
+    {"name": "Meghalaya", "images": ["../spots/meghalaya1.jpg"], "description": "Lush landscapes, best in autumn.", "rating": 4.7, "events": [], "months": [8,9,10]},
+    {"name": "Udaipur", "images": ["../spots/udaipur1.jpg"], "description": "Romantic lakes and palaces.", "rating": 4.8, "events": [], "months": [8,9,10]},
+    {"name": "Wayanad", "images": ["../spots/wayanad1.jpg"], "description": "Green hills and wildlife.", "rating": 4.7, "events": [], "months": [8,9,10]},
+    {"name": "Lonavala", "images": ["../spots/lonavala1.jpg"], "description": "Monsoon hill station.", "rating": 4.6, "events": [], "months": [6,7,8]},
+    {"name": "Munnar", "images": ["../spots/munnar1.jpg"], "description": "Tea gardens during monsoon.", "rating": 4.8, "events": [], "months": [6,7,8]},
+    {"name": "Coorg", "images": ["../spots/coorg1.jpg"], "description": "Coffee plantations, lush during rains.", "rating": 4.7, "events": [], "months": [6,7,8]},
+    {"name": "Mahabaleshwar", "images": ["../spots/mahabaleshwar1.jpg"], "description": "Monsoon greenery.", "rating": 4.6, "events": [], "months": [6,7,8]}
+  ],
+
+  "festival": [
+    {"name": "Varanasi", "images": ["../spots/varanasi1.jpg","../spots/varanasi2.jpg","../spots/varanasi3.jpg","../spots/varanasi4.jpg","../spots/varanasi5.jpg"], "description": "Spiritual festival of lights.", "rating": 4.9, "events": ["Dev Deepawali"]},
+    {"name": "Kolkata", "images": ["../spots/kolkata1.jpg","../spots/kolkata2.jpg","../spots/kolkata3.jpg","../spots/kolkata4.jpg","../spots/kolkata5.jpg"], "description": "Famous Durga Puja celebrations.", "rating": 4.8, "events": ["Durga Puja"]},
+    {"name": "Mathura–Vrindavan", "images": ["../spots/mathura1.jpg","../spots/mathura2.jpg","../spots/mathura3.jpg","../spots/mathura4.jpg","../spots/mathura5.jpg"], "description": "Colorful Holi festival.", "rating": 4.7, "events": ["Holi"]},
+    {"name": "Amritsar", "images": ["../spots/amritsar1.jpg","../spots/amritsar2.jpg","../spots/amritsar3.jpg","../spots/amritsar4.jpg","../spots/amritsar5.jpg"], "description": "Harvest festival Baisakhi.", "rating": 4.8, "events": ["Baisakhi"]},
+    {"name": "Pushkar", "images": ["../spots/pushkar1.jpg","../spots/pushkar2.jpg","../spots/pushkar3.jpg","../spots/pushkar4.jpg","../spots/pushkar5.jpg"], "description": "Camel festival and culture.", "rating": 4.6, "events": ["Pushkar Camel Fair"]},
+    {"name": "Rann of Kutch", "images": ["../spots/rann1.jpg","../spots/rann2.jpg","../spots/rann3.jpg","../spots/rann4.jpg","../spots/rann5.jpg"], "description": "Cultural festival in desert.", "rating": 4.7, "events": ["Rann Utsav"]}
+  ],
+
+  "adventure": [
+    {"name": "Rishikesh", "images": ["../spots/rishikesh1.jpg","../spots/rishikesh2.jpg","../spots/rishikesh3.jpg","../spots/rishikesh4.jpg","../spots/rishikesh5.jpg"], "description": "River rafting hotspot.", "rating": 4.8, "events": []},
+    {"name": "Bir Billing", "images": ["../spots/bir1.jpg","../spots/bir2.jpg","../spots/bir3.jpg","../spots/bir4.jpg"], "description": "Paragliding destination.", "rating": 4.9, "events": []},
+    {"name": "Ladakh", "images": ["../spots/ladakh1.jpg","../spots/ladakh2.jpg","../spots/ladakh3.jpg","../spots/ladakh4.jpg","../spots/ladakh5.jpg"], "description": "Bike trips and adventure.", "rating": 4.9, "events": []},
+    {"name": "Andaman", "images": ["../spots/andaman1.jpg","../spots/andaman2.jpg","../spots/andaman3.jpg","../spots/andaman4.jpg","../spots/andaman5.jpg"], "description": "Scuba diving and beaches.", "rating": 4.8, "events": []},
+    {"name": "Spiti Valley", "images": ["../spots/spiti1.jpg","../spots/spiti2.jpg","../spots/spiti3.jpg","../spots/spiti4.jpg","../spots/spiti5.jpg"], "description": "Trekking and road trips.", "rating": 4.8, "events": []}
+  ],
+
+  "nature": [
+    {"name": "Sikkim", "images": ["spots/sikkim1.jpg"], "description": "Himalayan hills and nature.", "rating": 4.7, "events": []},
+    {"name": "Munnar", "images": ["spots/munnar1.jpg"], "description": "Tea gardens and greenery.", "rating": 4.8, "events": []},
+    {"name": "Mussoorie", "images": ["spots/mussoorie1.jpg"], "description": "Queen of Hills.", "rating": 4.7, "events": []},
+    {"name": "Tawang", "images": ["spots/tawang1.jpg"], "description": "Monasteries and mountains.", "rating": 4.7, "events": []},
+    {"name": "Coorg", "images": ["spots/coorg1.jpg"], "description": "Coffee plantations.", "rating": 4.7, "events": []}
+  ],
+
+  "beach": [
+    {"name": "Goa", "images": ["../spots/goa1.jpg"], "description": "Beach destination.", "rating": 4.7, "events": []},
+    {"name": "Andaman & Nicobar", "images": ["spots/andaman1.jpg"], "description": "Tropical paradise.", "rating": 4.8, "events": []},
+    {"name": "Gokarna", "images": ["spots/gokarna1.jpg"], "description": "Hidden beaches.", "rating": 4.6, "events": []},
+    {"name": "Pondicherry", "images": ["spots/pondicherry1.jpg"], "description": "French colony vibes.", "rating": 4.7, "events": []},
+    {"name": "Lakshadweep", "images": ["spots/lakshadweep1.jpg"], "description": "Island paradise.", "rating": 4.9, "events": []}
+  ],
+
+  "heritage": [
+    {"name": "Jaipur", "images": ["../spots/jaipur1.jpg","../spots/jaipur2.jpg","../spots/jaipur3.jpg","../spots/jaipur4.jpg","../spots/jaipur5.jpg"], "description": "Historical forts and palaces.", "rating": 4.8, "events": []},
+    {"name": "Hampi", "images": ["../spots/hampi1.jpg","../spots/hampi2.jpg","../spots/hampi3.jpg","../spots/hampi4.jpg","../spots/hampi5.jpg"], "description": "Ruins of Vijayanagara Empire.", "rating": 4.7, "events": []},
+    {"name": "Khajuraho", "images": ["../spots/khajuraho1.jpg","../spots/khajuraho2.jpg","../spots/khajuraho3.jpg","../spots/khajuraho4.jpg","../spots/khajuraho5.jpg"], "description": "Famous temples.", "rating": 4.7, "events": []},
+    {"name": "Varanasi", "images": ["../spots/varanasi1.jpg","../spots/varanasi2.jpg","../spots/varanasi3.jpg","../spots/varanasi4.jpg","../spots/varanasi5.jpg"], "description": "Spiritual city.", "rating": 4.8, "events": []},
+    {"name": "Mysuru", "images": ["../spots/mysuru1.jpg","../spots/mysuru2.jpg","../spots/mysuru3.jpg","../spots/mysuru4.jpg","../spots/mysuru5.jpg"], "description": "Palaces and gardens.", "rating": 4.7, "events": []}
+  ],
+
+  "foodLifestyle": [
+    {"name": "Delhi", "images": ["../spots/delhi1.jpg","../spots/delhi2.jpg","../spots/delhi3.jpg","../spots/delhi4.jpg","../spots/delhi5.jpg"], "description": "Street food & nightlife.", "rating": 4.6, "events": []},
+    {"name": "Mumbai", "images": ["../spots/mumbai1.jpg","../spots/mumbai2.jpg","../spots/mumbai3.jpg","../spots/mumbai4.jpg","../spots/mumbai5.jpg"], "description": "Cultural city & food.", "rating": 4.6, "events": []},
+    {"name": "Bangalore", "images": ["../spots/bangalore1.jpg","../spots/bangalore2.jpg","../spots/bangalore3.jpg","../spots/bangalore4.jpg","../spots/bangalore5.jpg"], "description": "Modern city with tech and food.", "rating": 4.6, "events": []},
+    {"name": "Hyderabad", "images": ["../spots/hyderabad1.jpg","../spots/hyderabad2.jpg","../spots/hyderabad3.jpg","../spots/hyderabad4.jpg","../spots/hyderabad5.jpg"], "description": "Biryani & heritage.", "rating": 4.7, "events": []},
+    {"name": "Kolkata", "images": ["../spots/kolkata1.jpg","../spots/kolkata2.jpg","../spots/kolkata3.jpg","../spots/kolkata4.jpg","../spots/kolkata5.jpg"], "description": "Food & culture.", "rating": 4.7, "events": []}
+  ],
+
+  "offbeat": [
+    {"name": "Ziro Valley", "images": ["../spots/ziro1.jpg","../spots/ziro2.jpg","../spots/ziro3.jpg"], "description": "Hidden gem in Arunachal.", "rating": 4.8, "events": []},
+    {"name": "Majuli", "images": ["../spots/majuli1.jpg","../spots/majuli2.jpg","../spots/majuli3.jpg"], "description": "River island in Assam.", "rating": 4.7, "events": []},
+    {"name": "Patnitop", "images": ["../spots/patnitop1.jpg","../spots/patnitop2.jpg","../spots/patnitop3.jpg"], "description": "Hilly offbeat spot.", "rating": 4.6, "events": []},
+    {"name": "Diu", "images": ["../spots/diu1.jpg","../spots/diu2.jpg","../spots/diu3.jpg"], "description": "Coastal offbeat destination.", "rating": 4.6, "events": []},
+    {"name": "Tirthan Valley", "images": ["../spots/tirthan1.jpg","../spots/tirthan2.jpg","../spots/tirthan3.jpg"], "description": "Trekking paradise.", "rating": 4.7, "events": []},
+    {"name": "Chikmagalur", "images": ["../spots/chikmagalur1.jpg","../spots/chikmagalur2.jpg","../spots/chikmagalur3.jpg"], "description": "Coffee plantations.", "rating": 4.7, "events": []}
+  ],
+
+  "budget": [
+    {"name": "Rishikesh", "images": ["../spots/rishikesh1.jpg","../spots/rishikesh2.jpg","../spots/rishikesh3.jpg","../spots/rishikesh4.jpg","../spots/rishikesh5.jpg"], "description": "Budget adventure trips.", "rating": 4.6, "events": []},
+    {"name": "Pondicherry", "images": ["../spots/pondicherry1.jpg","../spots/pondicherry2.jpg","../spots/pondicherry3.jpg","../spots/pondicherry4.jpg","../spots/pondicherry5.jpg"], "description": "Budget beaches and culture.", "rating": 4.6, "events": []},
+    {"name": "Varanasi", "images": ["../spots/varanasi1.jpg","../spots/varanasi2.jpg","../spots/varanasi3.jpg","../spots/varanasi4.jpg","../spots/varanasi5.jpg"], "description": "Spiritual trips on budget.", "rating": 4.6, "events": []},
+    {"name": "Jaipur", "images": ["../spots/jaipur1.jpg","../spots/jaipur2.jpg","../spots/jaipur3.jpg","../spots/jaipur4.jpg","../spots/jaipur5.jpg"], "description": "Historical trips on budget.", "rating": 4.6, "events": []},
+    {"name": "McLeod Ganj", "images": ["../spots/mcleodganj1.jpg","../spots/mcleodganj3.jpg"], "description": "Himalayan budget destination.", "rating": 4.6, "events": []}
+  ],
+
+  "luxury": [
+    {"name": "Udaipur", "images": ["../spots/udaipur_lux1.jpg","../spots/udaipur2.jpg","../spots/udaipur3.jpg","../spots/udaipur4.jpg","../spots/udaipur5.jpg"], "description": "Luxury stay in palace resorts.", "rating": 4.9, "events": []},
+    {"name": "Goa", "images": ["../spots/goa_lux1.jpg","../spots/goa2.jpg","../spots/goa3.jpg","../spots/goa4.jpg","../spots/goa5.jpg"], "description": "Premium villas in Goa.", "rating": 4.9, "events": []},
+    {"name": "Kumarakom", "images": ["../spots/kumarakom1.jpg","../spots/kumarakom2.jpg","../spots/kumarakom3.jpg"], "description": "Luxury backwaters experience.", "rating": 4.8, "events": []},
+    {"name": "Jaipur", "images": ["../spots/jaipur_palace1.jpg","../spots/jaipur2.jpg","../spots/jaipur3.jpg","../spots/jaipur4.jpg","../spots/jaipur5.jpg"], "description": "Luxury palace hotels.", "rating": 4.9, "events": []},
+    {"name": "Andaman", "images": ["../spots/andaman_cruise1.jpg","../spots/andaman2.jpg","../spots/andaman3.jpg","../spots/andaman4.jpg","../spots/andaman5.jpg"], "description": "Luxury cruises in Andaman.", "rating": 4.9, "events": []}
+  ],
+
+  "wildlife": [
+    {"name": "Jim Corbett", "images": ["../spots/corbett1.jpg","../spots/corbett2.jpg","../spots/corbett3.jpg"], "description": "Tiger reserve and safari.", "rating": 4.8, "events": []},
+    {"name": "Ranthambore", "images": ["../spots/ranthambore1.jpg","../spots/ranthambore2.jpg","../spots/ranthambore3.jpg"], "description": "Wildlife reserve.", "rating": 4.8, "events": []},
+    {"name": "Kaziranga", "images": ["../spots/kaziranga1.jpg","../spots/kaziranga2.jpg","../spots/kaziranga3.jpg"], "description": "Rhino sanctuary.", "rating": 4.7, "events": []},
+    {"name": "Bandhavgarh", "images": ["../spots/bandhavgarh1.jpg","../spots/bandhavgarh2.jpg","../spots/bandhavgarh3.jpg"], "description": "Tiger reserve.", "rating": 4.8, "events": []},
+    {"name": "Periyar Wildlife Sanctuary", "images": ["../spots/periyar1.jpg","../spots/periyar2.jpg","../spots/periyar3.jpg"], "description": "Elephants and nature.", "rating": 4.7, "events": []}
+  ],
+
+  "spiritual": [
+    {"name": "Varanasi", "images": ["../spots/varanasi1.jpg","../spots/varanasi2.jpg","../spots/varanasi3.jpg","../spots/varanasi4.jpg","../spots/varanasi5.jpg"], "description": "Spiritual city on the Ganges.", "rating": 4.9, "events": []},
+    {"name": "Tirupati", "images": ["../spots/tirupati1.jpg","../spots/tirupati2.jpg","../spots/tirupati3.jpg"], "description": "Famous temple town.", "rating": 4.8, "events": []},
+    {"name": "Kedarnath", "images": ["../spots/kedarnath1.jpg","../spots/kedarnath2.jpg","../spots/kedarnath3.jpg"], "description": "Himalayan pilgrimage site.", "rating": 4.9, "events": []},
+    {"name": "Rishikesh", "images": ["../spots/rishikesh1.jpg","../spots/rishikesh2.jpg","../spots/rishikesh3.jpg","../spots/rishikesh4.jpg","../spots/rishikesh5.jpg"], "description": "Yoga and spiritual retreats.", "rating": 4.8, "events": []},
+    {"name": "Shirdi", "images": ["../spots/shirdi1.jpg","../spots/shirdi2.jpg","../spots/shirdi3.jpg"], "description": "Sai Baba temple town.", "rating": 4.7, "events": []},
+    {"name": "Golden Temple", "images": ["../spots/golden1.jpg","../spots/amritsar2.jpg","../spots/amritsar3.jpg","../spots/amritsar4.jpg","../spots/amritsar5.jpg"], "description": "Spiritual Sikh site.", "rating": 4.9, "events": []}
+  ]
+}
