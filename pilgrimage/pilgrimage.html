@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilgrimage Companion</title>
+  <link rel="stylesheet" href="pilgrimage.css">
+</head>
+<body>
+
+  <!-- Sidebar Drawer -->
+  <aside id="sidebar" class="sidebar">
+    <button class="close-btn" id="closeSidebar">&times;</button>
+    <div class="sidebar-content">
+      <h2 class="sidebar-logo">DREAMORA</h2>
+      <nav class="sidebar-links">
+        <a href="../index.html">Home</a>
+        <a href="../trendingspots/trendS.html">Trending Spots</a>
+        <a href="../bookings/booking.html">Booking</a>
+        <a href="../community/community.html">Community</a>
+        <a href="../pilgrimage/pilgrimage.html">Pilgrimage Companion</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Overlay -->
+  <div id="overlay" class="overlay"></div>
+
+  <!-- Top Bar -->
+  <header class="top-strip">
+    <div class="left-section">
+      <button class="menu-btn" id="openSidebar">&#9776;</button>
+      <div class="logo">DREAMORA</div>
+    </div>
+    <div class="right-section">
+      <a href="../user/dashboard.html" id="dashboardBtn" class="dashboard-btn">Dashboard</a>
+      <button id="logoutBtn" class="logout-btn">Log Out</button>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Top Rated Guides Carousel -->
+    <section class="guides-section">
+      <h2>Top Rated Guides</h2>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn left-btn">&#10094;</button>
+        <div class="carousel" id="guidesCarousel">
+          <div class="guide-card">
+            <img src="../pilgrimage/guide/guide1.jpg" alt="Guide 1">
+            <h3>Ravi Sharma</h3>
+            <p>5⭐ Expert in North India Temples</p>
+          </div>
+          <div class="guide-card">
+            <img src="../pilgrimage/guide/guide2.jpg" alt="Guide 2">
+            <h3>Meena Patel</h3>
+            <p>4.9⭐ Spiritual Tours Specialist</p>
+          </div>
+          <div class="guide-card">
+            <img src="../pilgrimage/guide/guide3.jpg" alt="Guide 3">
+            <h3>Amit Joshi</h3>
+            <p>5⭐ North Indian Pilgrimages</p>
+          </div>
+          <div class="guide-card">
+            <img src="../pilgrimage/guide/guide4.jpg" alt="Guide 4">
+            <h3>Sunita Verma</h3>
+            <p>4.8⭐ Temple Rituals Expert</p>
+          </div>
+        </div>
+        <button class="carousel-btn right-btn">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- Upcoming Religious Events -->
+    <section class="events-section">
+      <h2>Upcoming Religious Events</h2>
+      <div class="events-container">
+        <div class="event-card">
+          <h3>Devi Mandir Puja</h3>
+          <p>25th Nov 2025</p>
+        </div>
+        <div class="event-card">
+          <h3>Kumbh Mela</h3>
+          <p>12th Dec 2025</p>
+        </div>
+        <div class="event-card">
+          <h3>Ganesh Chaturthi</h3>
+          <p>1st Jan 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pilgrimage Packages -->
+    <section class="packages-section">
+      <h2>Religious Trip Packages</h2>
+      <div class="packages-container">
+        <div class="package-card">
+          <h3>Varanasi & Kashi Tour</h3>
+          <p>3 Days / 2 Nights</p>
+          <p>₹5000 per person</p>
+        </div>
+        <div class="package-card">
+          <h3>Haridwar & Rishikesh</h3>
+          <p>4 Days / 3 Nights</p>
+          <p>₹7000 per person</p>
+        </div>
+        <div class="package-card">
+          <h3>Tirupati & Temple Tour</h3>
+          <p>2 Days / 1 Night</p>
+          <p>₹4000 per person</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="pilgrimage.js"></script>
+</body>
+</html>

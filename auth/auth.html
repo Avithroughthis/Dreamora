@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dreamora — Sign Up / Log In</title>
+  <link rel="stylesheet" href="auth.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- === TOP NAV BAR === -->
+  <header class="top-strip">
+    <div class="logo">DREAMORA</div>
+    <nav class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../trendingspots/trendS.html">Trending spots</a>
+      <a href="../bookings/booking.html">Booking</a>
+      <a href="../community/community.html">Community</a>
+      <a href="../pilgrimage/pilgrimage.html">Pilgrimage Companion</a>
+    </nav>
+  </header>
+
+  <!-- === AUTH CONTAINER === -->
+ <div class="auth-container">
+  <div class="auth-card">
+    
+    <!-- Left: Form -->
+    <div class="auth-form-container">
+      <!-- Sign Up Form -->
+      <form id="signupForm" class="fade active">
+        <h2>Create Account</h2>
+        <label>Display Name</label>
+        <input id="displayName" type="text" placeholder="e.g. Alex Summers" required />
+        <label>Username</label>
+        <input id="username" type="text" placeholder="Choose a unique username" required />
+        <label>Phone Number</label>
+        <input id="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit number" required />
+        <label>Email</label>
+        <input id="email" type="email" placeholder="example@mail.com" required />
+        <label>Password</label>
+        <input id="password" type="password" minlength="6" required />
+        <label>Confirm Password</label>
+        <input id="confirmPassword" type="password" minlength="6" required />
+        <button type="submit">Sign Up</button>
+        <div id="authMessage"></div>
+        <div class="toggle-text">
+          Already have an account? <a id="showLogin">Log In</a>
+        </div>
+      </form>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="fade hidden">
+        <h2>Welcome Back</h2>
+        <label>Email</label>
+        <input id="loginEmail" type="email" required />
+        <label>Password</label>
+        <input id="loginPassword" type="password" required />
+        <button type="submit">Log In</button>
+        <div id="authMessage"></div>
+        <div class="toggle-text">
+          Don’t have an account? <a id="showSignup">Sign Up</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="auth-image-container"></div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+/* === Base === */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ddd7d7, #a89294);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* === Top Strip === */
+.top-strip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background: #60575766;
+  color: #b6c4ca;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  z-index: 10;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #ff6b93;
+  cursor: pointer;
+}
+
+.logo {
+  font-family: "ChettaVissto", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  color: #b6c4ca;
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px rgba(253, 15, 15, 0.68);
+}
+
+/* === Logout Button === */
+.logout-btn {
+  background: #ff6b93;
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-right: 70px;
+}
+.logout-btn:hover {
+  background: #954650;
+}
+
+/* === Sidebar Drawer === */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -270px;
+  width: 250px;
+  height: 100%;
+  background: #b6c4ca;
+  backdrop-filter: blur(10px);
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.2);
+  transition: left 0.4s ease;
+  z-index: 15;
+  border-right: 2px solid #c32d5a;
+}
+.sidebar.active {
+  left: 0;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #c32d5a;
+  cursor: pointer;
+}
+
+.sidebar-content {
+  padding: 80px 20px;
+}
+
+.sidebar-logo {
+  font-family: "ChettaVissto", sans-serif;
+  color: #c32d5a;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.sidebar-links {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sidebar-links a {
+  color: #954650;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+.sidebar-links a:hover {
+  color: #c32d5a;
+  transform: translateX(6px);
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(96, 87, 87, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s ease;
+  z-index: 5;
+}
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* === Profile Section === */
+.profile-section {
+  display: flex;
+  align-items: center;
+  padding: 120px 80px 40px;
+  gap: 30px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid #ffd6e0;
+}
+
+.profile-photo {
+  position: relative;
+}
+
+.profile-photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffb6c1;
+}
+
+.profile-photo input {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 120px;
+  height: 120px;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.user-info h2 {
+  margin: 0;
+  font-size: 1.8em;
+  color: #c32d5a;
+}
+
+.user-info p {
+  margin: 5px 0;
+  color: #666;
+  font-style: italic;
+}
+
+/* === Edit Profile Button === */
+.edit-btn {
+  background: #ff6b93;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+.edit-btn:hover {
+  background: #ff8fab;
+  transform: scale(1.05);
+}
+
+/* === Dashboard Content === */
+.dashboard-content {
+  flex: 1;
+  padding: 40px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+/* === Flights Section === */
+.flights-section {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.flights-section h3 {
+  color: #c32d5a;
+  border-bottom: 2px solid #ffd6e0;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  font-size: 1.4em;
+}
+
+.flight-list {
+  background: rgba(255, 250, 252, 0.7);
+  border-radius: 12px;
+  padding: 15px;
+  min-height: 80px;
+}
+
+.flight-card {
+  background: #fdf0f5;
+  border-radius: 12px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-left: 5px solid #ffb6c1;
+  font-size: 0.95em;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #aaa;
+  font-style: italic;
+}
+
+/* === Modal === */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(96, 87, 87, 0.45);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.modal.active {
+  display: flex;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+  background: #fffafc;
+  border-radius: 18px;
+  padding: 30px 40px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: left;
+  animation: slideUp 0.4s ease;
+}
+
+.modal-content h3 {
+  color: #c32d5a;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.modal-content label {
+  display: block;
+  margin: 10px 0 5px;
+  color: #333;
+  font-weight: 500;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #ffd6e0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  background: #fff8fa;
+}
+
+.modal-content input:focus {
+  border-color: #ff8fab;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.cancel-btn, .save-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #ccc;
+  color: #333;
+}
+
+.save-btn {
+  background: #ff8fab;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #ff6b93;
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.edit-modal{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.edit-modal.active{ display:flex; }
+
+.edit-box{
+  background:#fff;
+  padding:20px;
+  width:300px;
+  border-radius:8px;
+}
+
+.edit-box input{
+  width:100%;
+  margin:6px 0;
+  padding:7px;
+}
+
+.edit-actions{
+  display:flex;
+  justify-content: space-between;
+}

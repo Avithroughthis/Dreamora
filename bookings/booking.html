@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking — Dreamora</title>
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+
+  <!-- Sidebar Drawer -->
+  <aside id="sidebar" class="sidebar">
+    <button class="close-btn" id="closeSidebar">&times;</button>
+    <div class="sidebar-content">
+      <h2 class="sidebar-logo">DREAMORA</h2>
+      <nav class="sidebar-links">
+        <a href="../index.html">Home</a>
+        <a href="../trendingspots/trendS.html">Trending Spots</a>
+        <a href="../bookings/booking.html">Booking</a>
+        <a href="../community/community.html">Community</a>
+        <a href="../pilgrimage/pilgrimage.html">Pilgrimage Companion</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Overlay -->
+  <div id="overlay" class="overlay"></div>
+
+  <!-- Top Bar -->
+  <header class="top-strip">
+    <div class="left-section">
+      <button class="menu-btn" id="openSidebar">&#9776;</button>
+      <div class="logo">DREAMORA</div>
+    </div>
+    <div class="right-section">
+        <a href="../user/dashboard.html" id="dashboardBtn" class="dashboard-btn">Dashboard</a>
+        <button id="logoutBtn" class="logout-btn">Log Out</button>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+    <section class="page-title">
+        <h1>Booking</h1>
+    </section>
+
+  <!-- === Booking Circles Section === -->
+  <div class="page">
+    <div class="content">
+      <div class="circle" data-mode="Train">
+        <div class="circle_title">
+          <h2>Great Outdoors</h2>
+          <h3>Get some fresh air</h3>
+        </div>
+        <div class="circle_inner">
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc1.png" />
+          </div>
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc3.png" />
+          </div>
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc2.png" />
+          </div>
+        </div>
+        <div class="content_shadow"></div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="circle" data-mode="Bus">
+        <div class="circle_title">
+          <h2>City Breaks</h2>
+          <h3>Go somewhere new</h3>
+        </div>
+        <div class="circle_inner">
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc4.png" />
+          </div>
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc5.png" />
+          </div>
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc6.png" />
+          </div>
+        </div>
+        <div class="content_shadow"></div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="circle" data-mode="Plane">
+        <div class="circle_title">
+          <h2>Cheap Flights</h2>
+          <h3>Come fly with me</h3>
+        </div>
+        <div class="circle_inner">
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc7.png" />
+          </div>
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc8.png" />
+          </div>
+          <div class="circle_inner__layer">
+            <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/pc9.png" />
+          </div>
+        </div>
+        <div class="content_shadow"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const circles = document.querySelectorAll(".circle");
+      circles.forEach(circle => {
+        circle.addEventListener("click", () => {
+          const mode = circle.dataset.mode;
+          // Save selected mode to localStorage
+          localStorage.setItem("selectedTravelMode", mode);
+          // Redirect to ticket page
+          window.location.href = "../tickets/ticket.html";
+        });
+      });
+    });
+  </script>
+  <script src="booking.js"></script>
+</body>
+</html>

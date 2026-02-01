@@ -1,0 +1,194 @@
+@font-face {
+  font-family: 'ChettaVissto';
+  src: url('../fonts/ChettaVissto.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* === Base === */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #ddd7d7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: url('../images/authbg.jpg') no-repeat center center fixed; /* path to your image */
+  background-size: cover; /* makes image cover the full viewport */
+}
+
+/* === Top Strip === */
+.top-strip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background: #60575766;
+  color: #b6c4ca;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  z-index: 10;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Keep logo on left */
+.top-strip .logo {
+  font-family: 'ChettaVissto', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  color: #b6c4ca;
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px rgba(253, 15, 15, 0.68);
+}
+
+/* Center the nav links */
+.nav-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 50px; /* space between links */
+}
+
+.nav-links a {
+  color: #ddd7d7;
+  text-decoration: none;
+  font-weight: 800;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #954650;
+  transform: translateY(-2px);
+}
+
+/* === Auth Layout === */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 40px;
+  margin-left: 700px
+}
+
+.auth-card {
+  display: flex;          /* split layout */
+  width: 800px;           /* total width of card */
+  height: 700px;          /* fixed height */
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 30px #954650;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+}
+
+/* === Left side: Form === */
+.auth-form-container {
+  flex: 1;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* === Right side: Image === */
+.auth-image-container {
+  flex: 1;
+  background: url('../images/authside.png') center/cover no-repeat;
+}
+
+/* === Form Elements === */
+.auth-card h2 {
+  text-align: center;
+  font-weight: 600;
+  color: #c32d5a;
+  margin-bottom: 20px;
+}
+
+.auth-card label {
+  font-size: 0.95rem;
+  margin-top: 12px;
+  display: block;
+  color: #c32d5a;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #954650;
+  background: #9a5554;
+  color: #dda8dd;
+  font-size: 1rem;
+}
+
+.auth-card input::placeholder {
+  color: #b6c4ca; 
+  opacity: 1;
+}
+
+.auth-card button {
+  margin-top: 24px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background: #b6c4ca;
+  border: none;
+  color: #c32d5a;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.auth-card button:hover {
+  background: #a89294;
+}
+
+/* === Toggle & Message === */
+#authMessage {
+  text-align: center;
+  margin-top: 14px;
+  color: #c32d5a;
+  min-height: 20px;
+  font-size: 0.9rem;
+}
+
+.toggle-text {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #c32d5a;
+}
+
+.toggle-text a {
+  color: #dda8dd;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* === Animations === */
+.hidden {
+  display: none;
+}
+
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+.fade.active {
+  opacity: 1;
+  transform: translateY(0);
+}
