@@ -1,0 +1,572 @@
+body, html {
+  margin: 0;           /* remove padding */
+  padding: 0;
+  font-family: "Nunito", sans-serif;
+  height: 100%;
+  overflow-x: hidden;
+  background-color: rgba(191, 140, 179, 0);
+}
+
+.main-content {
+  margin-top: 80px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+/* ===== Top Strip ===== */
+.top-strip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background: #60575766;
+  color: #b6c4ca;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  z-index: 10;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #ff6b93;
+  cursor: pointer;
+}
+
+.logo {
+  font-family: "ChettaVissto", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  color: #b6c4ca;
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px rgba(253, 15, 15, 0.68);
+}
+
+/* === Auth Button (Single Log In / Sign Up) === */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  margin-right: 50px; /* move closer/further from right edge */
+  position: relative;
+  left: -20px; /* slight left shift for alignment */
+}
+
+/* === Auth Buttons Container === */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* spacing between buttons */
+  margin-right: 50px;
+  position: relative;
+  left: -20px;
+}
+
+/* === Login / Sign Up Button === */
+.auth-buttons .login-btn {
+  text-decoration: none;
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #ddd7d7;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.05);
+}
+
+.auth-buttons .login-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.25);
+}
+
+/* === Dashboard Button (Logged-in) === */
+.auth-buttons #dashboardBtn {
+  background: linear-gradient(135deg, #e6c3c3, #b6c4ca);
+  color: #954650;
+  box-shadow: 0 4px 10px #954650;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight:600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.auth-buttons #dashboardBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px #b6c4ca;
+}
+
+/* === Logout Button (Inside Auth Buttons) === */
+.auth-buttons .logout-btn {
+  background: #ff6b93;
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 8px 22px; /* match other buttons */
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(255, 107, 147, 0.3);
+}
+
+.auth-buttons .logout-btn:hover {
+  background: #954650;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(149, 70, 80, 0.5);
+}
+
+/* ===== Sidebar Drawer ===== */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -270px;
+  width: 250px;
+  height: 100%;
+  background: #b6c4ca;
+  backdrop-filter: blur(10px);
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.2);
+  transition: left 0.4s ease;
+  z-index: 15;
+  border-right: 2px solid #c32d5a;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #c32d5a;
+  cursor: pointer;
+}
+
+.sidebar-content {
+  padding: 80px 20px;
+}
+
+.sidebar-logo {
+  font-family: "ChettaVissto", sans-serif;
+  color: #c32d5a;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.sidebar-links {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sidebar-links a {
+  color: #954650;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+.sidebar-links a:hover {
+  color: #c32d5a;
+  transform: translateX(6px);
+}
+
+/* ===== Overlay ===== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(96, 87, 87, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s ease;
+  z-index: 5;
+}
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ===== Background Wrapper ===== */
+.background-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background-color: #ddd7d7;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+}
+
+.sidebar-links a {
+  color: #954650;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+.sidebar-links a:hover {
+  color: #c32d5a;
+  transform: translateX(6px);
+}
+
+/* ===== Overlay ===== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(96, 87, 87, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s ease;
+  z-index: 5;
+}
+
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Slider track */
+.slider-track {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  flex: 1;
+  padding: 1rem 0;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.slider-track::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Slider container should be relative */
+.slider-container {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Spot cards */
+.spot-card {
+  position: relative;
+  min-width: 250px;
+  flex-shrink: 0;
+  width: 250px;
+  height: 250px;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(149,70,80,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.spot-card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.spot-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: url('/trendingspots/spots/bg/border.png') no-repeat;
+  background-size: cover;
+  background-position: center;
+  z-index: 2;
+}
+
+.spot-name {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 0.5rem 0;
+  background: #b6c4cad9;
+  font-weight: 700;
+  color: #954650;
+  z-index: 3;               /* above both image and border */
+}
+
+.spot-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Modal styling - full page, fade-up */
+/* Modal wrapper */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none; /* hidden by default */
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 10000;
+  overflow-y: auto;
+  transition: opacity 0.3s ease;
+}
+
+/* When JS adds 'show' */
+.modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+/* Modal content */
+.modal-content {
+  background: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  transform: translateY(20px);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+/* Fade-up animation */
+.modal.show .modal-content {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Close button */
+.modal .close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 2rem;
+  color: #954650;
+  cursor: pointer;
+}
+
+.modal-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 1rem 2rem;
+  gap: 1rem;
+}
+
+.modal-images {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.modal-images img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.modal-images img:hover {
+  transform: scale(1.05);
+}
+
+.modal-gallery {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.gallery-img {
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.reviews-section {
+  margin: 1rem 0;
+  background: #f9f9f9;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.reviews-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.reviews-section li {
+  margin-bottom: 0.5rem;
+}
+
+.rating {
+  color: gold;
+  margin-left: 0.5rem;
+}
+
+.ai-summary {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.pros-box, .cons-box {
+  flex: 1 1 200px;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #fff0f5;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cons-box {
+  background: #ffe6e6;
+}
+
+.pros-box h4, .cons-box h4 {
+  margin-top: 0;
+}
+
+.upcoming-events {
+  margin-top: 1rem;
+  background: rgba(0,0,0,0.05);
+  padding: 1rem;
+  border-radius: 12px;
+  transition: background 0.3s;
+}
+
+.upcoming-events:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+#spotModal .modal-content {
+  max-width: 90%;
+  width: 95%;
+  padding: 2rem;
+  border-radius: 20px;
+  animation: fadeUp 0.4s ease forwards;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Arrow buttons */
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(149, 70, 80, 0.8);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+}
+
+.carousel-arrow.left {
+  left: 10px;
+}
+
+.carousel-arrow.right {
+  right: 10px;
+}
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== Page Title ===== */
+.trend-container > h1 {
+  font-family: 'ChettaVissto', sans-serif;
+  font-size: 3rem;
+  color: #b6c4ca;
+  text-align: center;
+  margin: 120px 0 30px 0;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+  background: linear-gradient(120deg, #ff6b93, #ffd1dc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: fadeIn 1s ease forwards;
+}
+
+/* ===== Category Section ===== */
+.category-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.category-section h2 {
+  font-family: 'ChettaVissto', sans-serif;
+  font-size: 2rem;
+  color: #954650;
+  margin-bottom: 15px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.category-section h2::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  background: #ff6b93;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}

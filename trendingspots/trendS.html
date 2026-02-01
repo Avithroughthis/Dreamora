@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trending Spots — Dreamora</title>
+  <link rel="stylesheet" href="/trendingspots/trendS.css">
+</head>
+<body>
+  <!-- Sidebar Drawer -->
+  <aside id="sidebar" class="sidebar">
+    <button class="close-btn" id="closeSidebar">&times;</button>
+    <div class="sidebar-content">
+      <h2 class="sidebar-logo">DREAMORA</h2>
+      <nav class="sidebar-links">
+        <a href="../index.html">Home</a>
+        <a href="../trendingspots/trendS.html">Trending Spots</a>
+        <a href="../bookings/booking.html">Booking</a>
+        <a href="../community/community.html">Community</a>
+        <a href="../pilgrimage/pilgrimage.html">Pilgrimage Companion</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Background Image (CSS only, no <img>) -->
+  <div class="background-wrapper"></div>
+
+  <!-- Top Bar -->
+  <header class="top-strip">
+    <div class="left-section">
+      <button class="menu-btn" id="openSidebar">&#9776;</button>
+      <div class="logo">DREAMORA</div>
+    </div>
+    <!--auth-buttons-->
+    <div class="auth-buttons">
+      <a href="../auth/auth.html" class="login-btn">Log In / Sign Up</a>
+      <a href="../user/dashboard.html" id="dashboardBtn" style="display:none;">Dashboard</a>
+      <button id="logoutBtn" class="logout-btn">Log Out</button>
+    </div>
+  </header>
+
+  <!-- Wrapper to push content below the fixed header -->
+  <div class="main-content">
+    <!-- Main Trending Spots Container -->
+    <main id="trendingContainer" class="trend-container">
+      <h1>Trending Spots in India</h1>
+      <!-- JS will dynamically populate category sections here -->
+    </main>
+  </div>
+
+  <!-- Modal for Spot Details -->
+  <div id="spotModal" class="modal">
+    <div class="modal-content fade-up">
+      <span class="close-btn">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/trendingspots/trendS.js"></script>
+
+</body>
+</html>
